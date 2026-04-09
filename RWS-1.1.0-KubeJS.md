@@ -1,5 +1,4 @@
 # KubeJS Integration
-_(documentation below works only for RWS 1.1.0)_
 
 Reimagined World Selection supports integration with KubeJS, allowing you to display custom information directly inside the world selection screen.
 
