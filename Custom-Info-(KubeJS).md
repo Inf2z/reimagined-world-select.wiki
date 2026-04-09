@@ -2,14 +2,9 @@
 
 Reimagined World Selection supports integration with KubeJS, allowing you to display custom information directly inside the world selection screen.
 
-The mod supports up to 6 custom variables:
+The mod supports nearly unlimited count of vars.
 
-- var1
-- var2
-- var3
-- var4
-- var5
-- var6
+_(Note: in RWS 1.1.0 max var count is 6, in 1.0.0 is 3.)_
 
 Each custom line in the config can independently use data from:
 
