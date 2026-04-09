@@ -1,2 +1,2 @@
-# KubeJS Integration 1.2.0
-_(documetation below works only in RWS 1.2.0+)_
+# KubeJS Integration
+_(documentation below works only for RWS 1.2.0)_
