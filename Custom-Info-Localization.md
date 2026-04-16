@@ -19,7 +19,7 @@ That means localization keys in your .json files will be look like this:
 # Example
 You want to create a Zombies Killed counter using variable #3. Then set it up like this:<br>
 **Label:** `%var3.lang.label%`<br>
-**Format:** `%var3.lang.format%`<br>
+**Format:** `%var% %var3.lang.format%`<br>
 In your `en_us.json` file:
 
     {
