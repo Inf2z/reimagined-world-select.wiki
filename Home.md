@@ -1,1 +1,1 @@
-Welcome to the Reimagined World Selection wiki!
+Welcome to the Reimagined World Select wiki!
