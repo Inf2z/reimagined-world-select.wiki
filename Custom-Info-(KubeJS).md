@@ -1,6 +1,6 @@
 # KubeJS Integration
 
-Reimagined World Selection supports integration with KubeJS, allowing you to display custom information directly inside the world selection screen.
+Reimagined World Select supports integration with KubeJS, allowing you to display custom information directly inside the world select screen.
 
 The mod supports nearly unlimited count of vars.
 
