@@ -19,6 +19,10 @@ Start your KubeJS script with:
 
     const RWS = Java.loadClass('com.inf2z.reimagined_world_selection.api.WorldSelectionAPI')
 
+Note: In RWS v1.3.1 API file path was changed, it should look like:
+
+    const RWS = Java.loadClass('com.inf2z.reimagined_world_select.api.RWSCustomInfoAPI')
+
 ---
 
 ## Storage Types
