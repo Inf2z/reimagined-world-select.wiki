@@ -1,25 +1,19 @@
 # KubeJS Integration
 
+This page is have actual information for RWS v1.3.1. In older version many things can be different.<br>
 Reimagined World Select supports integration with KubeJS, allowing you to display custom information directly inside the world select screen.
 
-The mod supports nearly unlimited count of vars.
-
-_(Note: in RWS 1.1.0 max var count is 6, in 1.0.0 is 3.)_
-
+The mod supports nearly unlimited count of vars.<br>
 Each custom line in the config can independently use data from:
 
-- the world
-- the current player
+- The World
+- The Current Player
 
 ---
 
 ## Importing the API
 
 Start your KubeJS script with:
-
-    const RWS = Java.loadClass('com.inf2z.reimagined_world_selection.api.WorldSelectionAPI')
-
-Note: In RWS v1.3.1 API file path was changed, it should look like:
 
     const RWS = Java.loadClass('com.inf2z.reimagined_world_select.api.RWSCustomInfoAPI')
 
@@ -203,7 +197,7 @@ Displayed result:
 
 Example KubeJS code:
 
-    const RWS = Java.loadClass('com.inf2z.reimagined_world_selection.api.WorldSelectionAPI')
+    const RWS = Java.loadClass('com.inf2z.reimagined_world_select.api.RWSCustomInfoAPI')
     RWS.addValue(1, "world", 1)
 
 Config:
@@ -218,7 +212,7 @@ Config:
 
 Example KubeJS code:
 
-    const RWS = Java.loadClass('com.inf2z.reimagined_world_selection.api.WorldSelectionAPI')
+    const RWS = Java.loadClass('com.inf2z.reimagined_world_select.api.RWSCustomInfoAPI')
     RWS.updateVar(2, "player", "Paladin")
 
 Config:
@@ -237,7 +231,7 @@ Displayed result:
 
 Example KubeJS code:
 
-    const RWS = Java.loadClass('com.inf2z.reimagined_world_selection.api.WorldSelectionAPI')
+    const RWS = Java.loadClass('com.inf2z.reimagined_world_select.api.RWSCustomInfoAPI')
     RWS.updateVar(3, "player", "1")
     RWS.updateVar(4, "player", "0")
 
