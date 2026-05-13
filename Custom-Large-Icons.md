@@ -5,7 +5,7 @@ What you need do in this situation is simple. Rename your custom image to custom
 
     minecraft
      ↳ saves
-       ↳ (your's world folder)
+       ↳ (your world folder)
          ↳ icon.png
          ↳ large_icon.png
          ↳ custom_large_icon.png
