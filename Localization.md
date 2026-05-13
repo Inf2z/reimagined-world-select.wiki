@@ -1,4 +1,4 @@
-# Custom Info Localization
+# Localization for the Custom Information
 To make your custom info accessible to players worldwide, you can use localization keys. This allows the mod to display text in the player's chosen language via a resource pack. All localization keys needed to be added through resourcepack:<br>
 
     (Your Resource Pack)
