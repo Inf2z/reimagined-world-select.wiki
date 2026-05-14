@@ -34,27 +34,27 @@ Every custom line has a mode in the config.
 ### Methods
 
 #### varSetValue(varNumber, storageType, varValue)
-Sets variable's value to text/number
+Sets variable's value to text/number.<br>
 _Examples_: 
 
     RWSCustomInfoAPI.varSetValue(1, "world", "hello")
     RWSCustomInfoAPI.varSetValue(2, "player", "25")
 
 #### varAddValue (varNumber, storageType, varValue)
-Adds value to the variable. Works only if variable and the value is a number.
+Adds value to the variable. Works only if variable and the value is a number.<br>
 _Example_:
 
     RWSCustomInfoAPI.varAddValue(2, "player", "5")
 
 #### varFreeze (varNumber, true/false)
-Freezes the variable
+Freezes the variable and its value.<br>
 _Example_: 
 
     RWSCustomInfoAPI.varFreeze(2, true)
 
 
 #### varGetValue (varNumber)
-Returns the exact stored value, text or number
+Returns the exact stored value, text or number.<br>
 _Example_:
 
     RWSCustomInfoAPI.varGetValue(2)
