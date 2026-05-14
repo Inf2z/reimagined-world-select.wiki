@@ -1,12 +1,12 @@
 # Custom Large Icons
-Reimagined World Select have dynamic updating large icons, but what if you want to make your own large icon?
-Regular large icon updates every time you hit pause, so this is not a solution.
-What you need do in this situation is simple. Rename your custom image to custom_large_icon.png and place it in the world folder:<br>
+Reimagined World Select gives you the ability to add your own large icons. Click on the Plus button in the upper-right corner of the Large Icon, and it will open a folder where you can place your custom icons:
 
     minecraft
      ↳ saves
        ↳ (your world folder)
-         ↳ icon.png
-         ↳ large_icon.png
-         ↳ custom_large_icon.png
-Custom large icon will be above regular large icon, and won't be updating, unless you update file manually.
+         ↳ rws_custom_icons
+           ↳ <file_name>.png
+           ↳ <file_name>.gif
+
+You can use `.png` and `.gif` files. Custom large icons have priority over regular large icons. That means, your icons won't be ever changed by the game. 
+If there is more than one file in the world folder, the panel will start a slideshow. Slideshow and fade animation are configurable and can be changed in the mod config.
