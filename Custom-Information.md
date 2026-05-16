@@ -40,20 +40,20 @@ _Examples_:
     RWSCustomInfoAPI.varSetValue(1, "world", "hello")
     RWSCustomInfoAPI.varSetValue(2, "player", "25")
 
-#### varAddValue (varNumber, storageType, varValue)
+#### varAddValue(varNumber, storageType, varValue)
 Adds value to the variable. Works only if variable and the value is a number.<br>
 _Example_:
 
     RWSCustomInfoAPI.varAddValue(2, "player", "5")
 
-#### varFreeze (varNumber, true/false)
+#### varFreeze(varNumber, true/false)
 Freezes the variable and its value.<br>
 _Example_: 
 
     RWSCustomInfoAPI.varFreeze(2, true)
 
 
-#### varGetValue (varNumber)
+#### varGetValue(varNumber)
 Returns the exact stored value, text or number.<br>
 _Example_:
 
