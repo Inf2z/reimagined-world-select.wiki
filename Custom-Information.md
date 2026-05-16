@@ -1,5 +1,5 @@
 # Basics
-This page has actual information for RWS v1.4.0. In older version, many things may be different.<br>
+This page has actual information for RWS v1.4.0+. In older version, many things may be different.<br>
 Reimagined World Select supports integration with KubeJS, allowing you to display custom information directly inside the world select screen.
 
 The mod supports nearly unlimited count of variables.<br>
